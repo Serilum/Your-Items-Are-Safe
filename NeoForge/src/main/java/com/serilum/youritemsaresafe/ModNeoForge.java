@@ -1,7 +1,7 @@
 package com.serilum.youritemsaresafe;
 
-import com.natamus.collective.check.RegisterMod;
-import com.natamus.collective.check.ShouldLoadCheck;
+import com.serilum.collective.check.RegisterMod;
+import com.serilum.collective.check.ShouldLoadCheck;
 import com.serilum.youritemsaresafe.neoforge.config.IntegrateNeoForgeConfig;
 import com.serilum.youritemsaresafe.neoforge.events.NeoForgeDeathEvent;
 import com.serilum.youritemsaresafe.util.Reference;

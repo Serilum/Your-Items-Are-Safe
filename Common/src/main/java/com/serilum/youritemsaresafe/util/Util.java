@@ -1,9 +1,9 @@
 package com.serilum.youritemsaresafe.util;
 
-import com.natamus.collective.functions.CompareBlockFunctions;
-import com.natamus.collective.functions.CompareItemFunctions;
-import com.natamus.collective.functions.ConfigFunctions;
-import com.natamus.collective.functions.MessageFunctions;
+import com.serilum.collective.functions.CompareBlockFunctions;
+import com.serilum.collective.functions.CompareItemFunctions;
+import com.serilum.collective.functions.ConfigFunctions;
+import com.serilum.collective.functions.MessageFunctions;
 import com.serilum.youritemsaresafe.config.ConfigHandler;
 import com.serilum.youritemsaresafe.data.Constants;
 import net.minecraft.ChatFormatting;

@@ -1,7 +1,7 @@
 package com.serilum.youritemsaresafe;
 
-import com.natamus.collective.features.PlayerHeadCacheFeature;
-import com.natamus.collective.services.Services;
+import com.serilum.collective.features.PlayerHeadCacheFeature;
+import com.serilum.collective.services.Services;
 import com.serilum.youritemsaresafe.config.ConfigHandler;
 import com.serilum.youritemsaresafe.data.Constants;
 

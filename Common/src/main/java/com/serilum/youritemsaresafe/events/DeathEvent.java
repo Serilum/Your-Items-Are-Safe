@@ -1,10 +1,10 @@
 package com.serilum.youritemsaresafe.events;
 
-import com.natamus.collective.features.PlayerHeadCacheFeature;
-import com.natamus.collective.functions.CompareBlockFunctions;
-import com.natamus.collective.functions.DataFunctions;
-import com.natamus.collective.functions.TaskFunctions;
-import com.natamus.collective.functions.TileEntityFunctions;
+import com.serilum.collective.features.PlayerHeadCacheFeature;
+import com.serilum.collective.functions.CompareBlockFunctions;
+import com.serilum.collective.functions.DataFunctions;
+import com.serilum.collective.functions.TaskFunctions;
+import com.serilum.collective.functions.TileEntityFunctions;
 import com.serilum.youritemsaresafe.config.ConfigHandler;
 import com.serilum.youritemsaresafe.data.Constants;
 import com.serilum.youritemsaresafe.data.Variables;
